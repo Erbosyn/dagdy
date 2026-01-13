@@ -1,0 +1,4 @@
+enum AppLang {
+  kz,
+  ru,
+}
